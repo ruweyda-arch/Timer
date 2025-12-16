@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<style>
+
+
+.clock{
+
+    color: white;
+       width: 350px;
+       height: 230px;
+       background-color  :rgb(29, 50, 77);
+       border-radius: 10px;
+       margin-left: 35%;
+       margin-top: 15%;
+       box-shadow: 5px 5px 15px black;
+}
+
+
+   
+    .mdy{
+        display: flex;
+        gap: 10px;
+        margin-left: 40px; 
+        /* margin-top: 50px;         */
+
+    }
+
+   .hmsam{
+    display: flex;
+   gap: 8px;
+   margin-left: 90px;
+  /* margin-top: 30px;         */
+
+   }
+   .hmsam #AmPm{
+       
+       color: rgb(189, 25, 226);
+    
+    }
+    .hmsam #second{
+        color: rgb(225, 221, 221);
+        
+    }
+
+
+
+
+
+</style>
+
+
+
+    
+<div  class="clock"    class="flex h-screen justify-center items-center">
+<div  >
+
+<div  class="mdy" class="flex gap-2">
+<h1 id="day">20</h1>
+<h1 id="month">apl </h1>
+<h1 id="year">2030 </h1>
+</div>
+
+<div class="hmsam" class="flex gap-2">
+
+    <h1 id="hour">13</h1>
+<h1 id="minutes">04</h1>
+<h1 id="second">00 </h1>
+<h1 id="AmPm">Am</h1>
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="clock.js"></script>
+ 
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+ 
